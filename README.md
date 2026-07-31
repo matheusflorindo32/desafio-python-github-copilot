@@ -48,11 +48,14 @@
 </p>
 </div>
 📋 Sobre
+
 Este repositório reúne 11 algoritmos em Python, organizados em três níveis de dificuldade — básico, intermediário e avançado. Cada algoritmo é uma função independente, com validação de entrada, documentação completa e testes automatizados.
 O projeto foi construído como entrega do desafio da DIO "Resolvendo Códigos em Python com o GitHub Copilot", mas expandiu a proposta original ao adicionar uma interface de linha de comando interativa, 32 testes com pytest, lint com Ruff e integração contínua via GitHub Actions.
 A inteligência artificial foi utilizada como assistente de análise, não como autora do código. Toda sugestão do GitHub Copilot passou por revisão humana antes de ser incorporada.
 Em uma frase: se você quer ver como Python, testes, CI e revisão crítica de IA se combinam em um projeto educacional, este repositório é um exemplo funcional.
+
 🛠️ Stack
+
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" alt="pytest" />
@@ -61,7 +64,9 @@ Em uma frase: se você quer ver como Python, testes, CI e revisão crítica de I
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
 </p>
+
 Tecnologia	Versão	Papel
+
 Python	3.11+	Linguagem principal; type hints nativos e desempenho moderno
 pytest	≥8.3,<10	Framework de testes; parametrização e cobertura de casos extremos
 pytest-cov	≥6,<8	Geração de relatórios de cobertura de código
@@ -70,7 +75,9 @@ Git	—	Controle de versão com commits semânticos (Conventional Commits)
 GitHub	—	Hospedagem do código, revisão de PR e rastreamento de mudanças
 GitHub Actions	—	Integração contínua que valida cada alteração automaticamente
 GitHub Copilot	—	Assistente de análise e sugestão; revisado criticamente pelo autor
+
 ✨ Funcionalidades
+
 🎯 Algoritmos Implementados (11)
 <table>
 <tr>
@@ -96,7 +103,9 @@ GitHub Copilot	—	Assistente de análise e sugestão; revisado criticamente pel
 </td>
 </tr>
 </table>
+
 🏆 Destaques Técnicos
+
 Característica	Detalhe
 🧪 Testes	32 testes automatizados com pytest, incluindo casos de borda
 🔄 CI/CD	GitHub Actions com matriz Python 3.11 / 3.12 / 3.13
@@ -105,7 +114,9 @@ Característica	Detalhe
 📚 Documentação	Docstrings, decisões técnicas e processo com Copilot documentados
 🔒 Licença	MIT — aberto para estudo, fork e contribuição
 🏗️ Arquitetura
+
 Estrutura de Diretórios
+
 desafio-python-github-copilot/
 ├── 📁 .github/
 │   └── 📁 workflows/
@@ -142,7 +153,9 @@ desafio-python-github-copilot/
 ├── 📄 pyproject.toml                 # Configuração do projeto
 ├── 📄 requirements-dev.txt           # Dependências de desenvolvimento
 └── 📄 README.md                      # Este documento
+
 Fluxo de Desenvolvimento
+
 flowchart LR
     subgraph Desenvolvimento
         A[👨‍💻 Dev] -->|git commit| B[📦 GitHub]
@@ -169,7 +182,9 @@ flowchart LR
 
     style H fill:#0f3460,stroke:#e94560,stroke-width:2px,color:#fff
     style I fill:#1a1a2e,stroke:#e94560,stroke-width:2px,color:#fff
+    
 ⚡️ Execução Rápida
+
 <div style="background: #0f3460; border-left: 4px solid #e94560; padding: 16px; margin: 16px 0; border-radius: 4px;">
 🚀 Comece em 30 segundos
 # 1. Clone
@@ -186,7 +201,9 @@ python -m pip install -r requirements-dev.txt
 # 4. Execute
 python -m src.cli
 </div>
+
 💻 Exemplo de Uso
+
 === Laboratório de Algoritmos com Python e GitHub Copilot ===
 1.  Verificar par ou ímpar
 2.  Calcular média
