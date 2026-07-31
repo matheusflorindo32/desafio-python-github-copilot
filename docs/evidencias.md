@@ -34,5 +34,5 @@ verificados.
 - **Sugestões recusadas ou ajustadas:** o modo não interativo foi adiado por ampliar o escopo. A sugestão de transformar `target-version` do Ruff em lista não foi adotada, pois `py311` representa corretamente a versão mínima suportada.
 - **Revisão humana:** a alteração foi limitada ao workflow, preservando algoritmos, CLI e testes.
 - **Validação:** Ruff, formatação e pytest executados pelo GitHub Actions nas três versões.
-- **Resultado:** preencher após a aprovação dos três jobs.
+- **Resultado:** GitHub Actions concluído com sucesso em Python 3.11, 3.12 e 3.13, totalizando 6 verificações aprovadas, sem falhas ou cancelamentos.
 - **Aprendizado:** sugestões de IA precisam ser avaliadas criticamente antes de serem incorporadas.
