@@ -1,6 +1,7 @@
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a1a2e,50:16213e,100:0f3460&height=200&section=header&text=Laborat%C3%B3rio%20de%20Algoritmos&fontSize=42&fontColor=e94560&animation=fadeIn&fontAlignY=55&desc=Python%20%C2%B7%20Testes%20%C2%B7%20CI%20%C2%B7%20GitHub%20Copilot&descSize=18&descAlignY=75" alt="Laboratório de Algoritmos com Python e GitHub Copilot" />
-Laboratório de Algoritmos com Python e GitHub Copilot
+
+  Laboratório de Algoritmos com Python e GitHub Copilot
 <p align="center">
   <em>Uma coleção estruturada de algoritmos em Python — do básico ao avançado — com testes automatizados, integração contínua e desenvolvimento assistido por IA.</em>
 </p>
