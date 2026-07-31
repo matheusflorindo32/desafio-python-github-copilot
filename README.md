@@ -1,132 +1,148 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,45:172554,100:2563EB&height=220&section=header&text=Laborat%C3%B3rio%20de%20Algoritmos&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Python%20%E2%80%A2%20Testes%20%E2%80%A2%20Integra%C3%A7%C3%A3o%20Cont%C3%ADnua%20%E2%80%A2%20GitHub%20Copilot&descSize=17&descAlignY=58" alt="Banner do Laboratório de Algoritmos com Python e GitHub Copilot" />
+**English** | [Português do Brasil](README.pt-BR.md)
 
-<h1>Laboratório de Algoritmos com Python e GitHub Copilot</h1>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,45:172554,100:2563EB&height=220&section=header&text=Python%20Algorithms%20Lab&fontSize=44&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Testing%20%E2%80%A2%20Code%20Quality%20%E2%80%A2%20Continuous%20Integration%20%E2%80%A2%20GitHub%20Copilot&descSize=16&descAlignY=58" alt="Python Algorithms Lab with testing, continuous integration, and GitHub Copilot" />
+
+<h1>Python Algorithms Lab with GitHub Copilot</h1>
 
 <p>
-  Uma implementação educacional organizada do básico ao avançado, com
-  <strong>testes automatizados</strong>, <strong>qualidade de código</strong>,
-  <strong>integração contínua</strong> e uso responsável de inteligência artificial.
+  A tested Python CLI project featuring <strong>11 algorithmic exercises</strong>,
+  <strong>32 pytest cases</strong>, automated code-quality checks, and continuous
+  integration across <strong>Python 3.11, 3.12, and 3.13</strong>.
 </p>
 
 <p>
   <a href="https://www.python.org/">
-    <img src="https://img.shields.io/badge/Python-3.11%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.11 ou superior" />
+    <img src="https://img.shields.io/badge/Python-3.11%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.11 or newer" />
   </a>
   <a href="https://github.com/matheusflorindo32/desafio-python-github-copilot/actions/workflows/tests.yml">
-    <img src="https://github.com/matheusflorindo32/desafio-python-github-copilot/actions/workflows/tests.yml/badge.svg?branch=main" alt="Status do workflow Testes e qualidade" />
+    <img src="https://github.com/matheusflorindo32/desafio-python-github-copilot/actions/workflows/tests.yml/badge.svg?branch=main" alt="Tests and quality workflow status" />
   </a>
   <a href="https://docs.pytest.org/">
-    <img src="https://img.shields.io/badge/pytest-32%20casos-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" alt="32 casos de teste com pytest" />
+    <img src="https://img.shields.io/badge/pytest-32%20cases-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" alt="32 pytest cases" />
   </a>
   <a href="https://docs.astral.sh/ruff/">
-    <img src="https://img.shields.io/badge/Ruff-lint%20%2B%20format-D7FF64?style=for-the-badge&logo=ruff&logoColor=1A1A1A" alt="Ruff para lint e formatação" />
+    <img src="https://img.shields.io/badge/Ruff-lint%20%2B%20format-D7FF64?style=for-the-badge&logo=ruff&logoColor=1A1A1A" alt="Ruff for linting and formatting" />
   </a>
   <a href="LICENSE">
-    <img src="https://img.shields.io/badge/Licen%C3%A7a-MIT-2EA44F?style=for-the-badge" alt="Licença MIT" />
+    <img src="https://img.shields.io/badge/License-MIT-2EA44F?style=for-the-badge" alt="MIT License" />
   </a>
 </p>
 
 <p>
-  <a href="#visão-geral">Visão geral</a> •
-  <a href="#funcionalidades">Funcionalidades</a> •
-  <a href="#arquitetura">Arquitetura</a> •
-  <a href="#como-executar">Execução</a> •
-  <a href="#testes-e-qualidade">Testes</a> •
-  <a href="#uso-do-github-copilot">Copilot</a>
+  <a href="#overview">Overview</a> •
+  <a href="#what-this-project-demonstrates">Engineering skills</a> •
+  <a href="#features">Features</a> •
+  <a href="#architecture">Architecture</a> •
+  <a href="#getting-started">Getting started</a> •
+  <a href="#tests-and-code-quality">Tests</a> •
+  <a href="#responsible-use-of-github-copilot">Copilot</a>
 </p>
 
 </div>
 
 ---
 
-## Visão geral
+## Overview
 
-Este repositório reúne **11 funcionalidades em Python**, organizadas em três níveis de dificuldade. A lógica de cada exercício foi separada da interface de linha de comando, permitindo reutilização, testes independentes e evolução gradual do projeto.
+This repository is a modular Python learning project built around **11 small, independently testable features**. The business logic is separated from the command-line interface, making the code easier to understand, test, reuse, and extend.
 
-O trabalho foi desenvolvido para o desafio da DIO **“Resolvendo Códigos em Python com o GitHub Copilot”**. A proposta foi ampliada com uma CLI interativa, validação de entradas, documentação técnica, 32 casos de teste, Ruff e GitHub Actions em Python 3.11, 3.12 e 3.13.
+The project combines algorithm practice with engineering practices commonly expected in professional repositories: input validation, explicit exceptions, type hints, docstrings, automated tests, linting, formatting checks, Git-based review, and multi-version continuous integration.
 
 > [!IMPORTANT]
-> A inteligência artificial foi utilizada como assistente de análise e sugestão. Toda alteração incorporada ao projeto permaneceu sob revisão e responsabilidade humana.
+> Artificial intelligence was used as an analysis and suggestion assistant. Every accepted change remained subject to human review, technical verification, and testing.
 
-### Em palavras simples
+### Recruiter snapshot
 
-Este projeto funciona como uma pequena caixa de ferramentas: o usuário escolhe uma opção no terminal, fornece uma informação e recebe um resultado. Além disso, testes automáticos conferem se os programas continuam funcionando, e o GitHub repete essa verificação sempre que o repositório é atualizado.
-
-### Projeto em números
-
-| Indicador | Resultado confirmado |
-|---|---:|
-| Funcionalidades principais | 11 |
-| Níveis de dificuldade | 3 |
-| Casos de teste | 32 |
-| Versões verificadas no CI | Python 3.11, 3.12 e 3.13 |
-| Interface | CLI interativa |
-| Licença | MIT |
-
----
-
-## Desafio DIO
-
-O repositório é uma implementação própria criada a partir da proposta educacional disponibilizada no desafio da DIO.
-
-| Critério | Como foi atendido |
+| Signal | Evidence in this repository |
 |---|---|
-| Aplicação prática | Algoritmos executáveis por uma interface interativa no terminal |
-| Aperfeiçoamento da proposta | Organização por níveis, CLI, validações, testes, Ruff e CI |
-| Código-fonte público | Módulos publicados em [`src/`](src/) |
-| Documentação das decisões | Registro em [`docs/decisoes-tecnicas.md`](docs/decisoes-tecnicas.md) |
-| Uso do GitHub | Histórico de commits, Pull Request e GitHub Actions |
-| Evidências do processo | Registros em [`docs/evidencias.md`](docs/evidencias.md) |
-| Material complementar | Testes, guia de contribuição, licença e documentos técnicos |
+| Python fundamentals | 11 exercises across basic, intermediate, and advanced levels |
+| Testing discipline | 32 pytest cases, including edge cases and invalid inputs |
+| Code quality | Ruff linting, import organization, and formatting checks |
+| Compatibility | CI runs on Python 3.11, 3.12, and 3.13 |
+| Software design | CLI separated from reusable algorithm modules |
+| Error handling | Explicit `TypeError` and `ValueError` contracts |
+| Technical communication | Architecture, decisions, evidence, and contribution guides |
+| AI literacy | Copilot suggestions reviewed, accepted, rejected, or deferred with reasons |
+
+### In plain English
+
+The application works like a small toolbox. A user selects an option in the terminal, provides input, and receives a result. Automated tests check that the tools behave correctly, while GitHub Actions repeats the validation whenever the repository changes.
+
+### Project at a glance
+
+| Metric | Confirmed value |
+|---|---:|
+| Main features | 11 |
+| Difficulty levels | 3 |
+| Test cases | 32 |
+| Python versions in CI | 3.11, 3.12, and 3.13 |
+| Interface | Interactive CLI |
+| License | MIT |
 
 ---
 
-## Funcionalidades
+## What this project demonstrates
 
-### Nível básico
+- Breaking problems into small, testable functions
+- Separating domain logic from user interaction
+- Designing explicit function contracts with type hints and docstrings
+- Validating inputs and handling failure paths deliberately
+- Writing unit and parametrized tests with pytest
+- Covering empty values, duplicates, negative numbers, invalid types, and boundary cases
+- Enforcing code quality automatically with Ruff
+- Using GitHub Actions for multi-version continuous integration
+- Working through branches and Pull Requests
+- Reviewing AI-generated suggestions critically instead of accepting them automatically
+- Documenting architectural decisions, limitations, and future work
 
-| Algoritmo | Objetivo | Comportamento relevante |
+---
+
+## Features
+
+### Basic level
+
+| Algorithm | Purpose | Relevant behavior |
 |---|---|---|
-| Par ou ímpar | Identificar a paridade de um número inteiro | Rejeita tipos inadequados |
-| Calculadora de média | Calcular a média de uma sequência de notas | Valida lista vazia e valores fora do contrato |
-| Tabuada | Gerar uma tabuada completa | Aceita números positivos, zero e negativos |
+| Even or odd | Determine the parity of an integer | Rejects inappropriate types |
+| Average calculator | Calculate the arithmetic mean of grades | Validates empty input and values outside the accepted range |
+| Multiplication table | Generate a complete multiplication table | Supports positive numbers, zero, and negative numbers |
 
-### Nível intermediário
+### Intermediate level
 
-| Algoritmo | Objetivo | Comportamento relevante |
+| Algorithm | Purpose | Relevant behavior |
 |---|---|---|
-| Palíndromo | Verificar se um texto pode ser lido da mesma forma nos dois sentidos | Normaliza caixa, espaços e acentos |
-| Frequência de palavras | Contar ocorrências em um texto | Normaliza palavras antes da contagem |
-| Segundo maior | Encontrar o segundo maior valor distinto | Trata repetições, negativos e entradas insuficientes |
-| Validador de senha | Avaliar uma senha segundo regras pedagógicas | Verifica tamanho, maiúscula, minúscula, número, símbolo e ausência de espaços |
+| Palindrome checker | Determine whether text reads the same in both directions | Normalizes case, spacing, and accents |
+| Word-frequency counter | Count occurrences in a text | Normalizes words before counting |
+| Second-largest value | Find the second-largest distinct number | Handles duplicates, negatives, and insufficient input |
+| Password validator | Evaluate a password against educational rules | Checks length, uppercase, lowercase, number, symbol, and absence of spaces |
 
-### Nível avançado
+### Advanced level
 
-| Algoritmo | Objetivo | Complexidade ou destaque |
+| Algorithm | Purpose | Complexity or highlight |
 |---|---|---|
-| Busca binária | Localizar um valor em uma sequência ordenada | `O(log n)` e validação da ordenação |
-| Bubble sort | Demonstrar uma ordenação didática | `O(n²)` |
-| Ordenação eficiente | Ordenar usando `sorted` | Timsort, `O(n log n)` no pior caso |
-| Fibonacci | Gerar uma sequência de termos | Implementação iterativa |
-| Analisador de texto | Produzir estatísticas textuais | Contagens e palavra mais frequente |
+| Binary search | Find a value in a sorted sequence | `O(log n)` with ordering validation |
+| Bubble sort | Demonstrate a didactic sorting algorithm | `O(n²)` |
+| Efficient sorting | Sort values with Python's `sorted` | Timsort, `O(n log n)` worst case |
+| Fibonacci sequence | Generate a requested number of terms | Iterative implementation |
+| Text analyzer | Produce text statistics | Counts and most-frequent-word analysis |
 
 > [!NOTE]
-> O validador de senha é um exercício pedagógico. Ele não substitui políticas reais de autenticação, análise de vazamentos ou mecanismos de proteção de credenciais.
+> The password validator is an educational exercise. It does not replace production authentication policies, leaked-password checks, credential protection, or risk-based security controls.
 
 ---
 
-## Arquitetura
+## Architecture
 
-A CLI coordena a entrada e a saída. As regras permanecem em funções independentes, que podem ser testadas sem interação manual.
+The CLI coordinates input and output. The algorithm modules remain independent and can be tested without manual terminal interaction.
 
 ```mermaid
 flowchart LR
-    U[Usuário] --> CLI[CLI interativa]
-    CLI --> B[Algoritmos básicos]
-    CLI --> I[Algoritmos intermediários]
-    CLI --> A[Algoritmos avançados]
+    U[User] --> CLI[Interactive CLI]
+    CLI --> B[Basic algorithms]
+    CLI --> I[Intermediate algorithms]
+    CLI --> A[Advanced algorithms]
 
     T[pytest] --> B
     T --> I
@@ -138,7 +154,7 @@ flowchart LR
     CI --> P[Python 3.11 · 3.12 · 3.13]
 ```
 
-### Estrutura do repositório
+### Repository structure
 
 ```text
 desafio-python-github-copilot/
@@ -175,36 +191,40 @@ desafio-python-github-copilot/
 ├── LICENSE
 ├── pyproject.toml
 ├── requirements-dev.txt
-└── README.md
+├── README.md
+└── README.pt-BR.md
 ```
 
+> [!NOTE]
+> Source identifiers and CLI messages remain in Portuguese because the project originated from a Brazilian educational challenge. The primary project documentation is now available in English, with a complete Portuguese version preserved in [`README.pt-BR.md`](README.pt-BR.md).
+
 ---
 
-## Tecnologias e ferramentas
+## Technology stack
 
-| Tecnologia | Versão ou configuração | Papel no projeto |
+| Technology | Version or configuration | Role |
 |---|---|---|
-| Python | 3.11 ou superior | Implementação dos algoritmos e da CLI |
-| pytest | `>=8.3,<10` | Testes automatizados e parametrização |
-| pytest-cov | `>=6,<8` | Relatórios locais de cobertura, sem percentual publicado |
-| Ruff | `>=0.12,<1` | Lint, organização de imports e formatação |
-| Git | Histórico versionado | Controle das alterações |
-| GitHub | Repositório e Pull Requests | Publicação, revisão e rastreabilidade |
-| GitHub Actions | Matriz 3.11–3.13 | Integração contínua |
-| GitHub Copilot | Assistente | Auditoria e sugestões submetidas à revisão humana |
+| Python | 3.11 or newer | Algorithms and CLI implementation |
+| pytest | `>=8.3,<10` | Automated and parametrized tests |
+| pytest-cov | `>=6,<8` | Optional local coverage reports; no percentage is claimed publicly |
+| Ruff | `>=0.12,<1` | Linting, import organization, and formatting |
+| Git | Versioned history | Change tracking |
+| GitHub | Repository and Pull Requests | Publishing, review, and traceability |
+| GitHub Actions | Python 3.11–3.13 matrix | Continuous integration |
+| GitHub Copilot | Assistant | Repository audit and suggestions under human review |
 
 ---
 
-## Como executar
+## Getting started
 
-### 1. Clonar o repositório
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/matheusflorindo32/desafio-python-github-copilot.git
 cd desafio-python-github-copilot
 ```
 
-### 2. Criar o ambiente virtual
+### 2. Create a virtual environment
 
 ```bash
 python -m venv .venv
@@ -216,20 +236,20 @@ python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 ```
 
-**Linux ou macOS**
+**Linux or macOS**
 
 ```bash
 source .venv/bin/activate
 ```
 
-### 3. Instalar as dependências
+### 3. Install development dependencies
 
 ```bash
 python -m pip install --upgrade pip
 python -m pip install -r requirements-dev.txt
 ```
 
-### 4. Iniciar a aplicação
+### 4. Run the application
 
 ```bash
 python -m src.cli
@@ -237,7 +257,9 @@ python -m src.cli
 
 ---
 
-## Exemplo de uso
+## CLI demo
+
+The interface remains in Portuguese, matching the original educational context:
 
 ```text
 === Laboratório de Algoritmos com Python e GitHub Copilot ===
@@ -259,7 +281,7 @@ Notas separadas por vírgula: 8, 7.5, 9
 Média: 8.17
 ```
 
-Entradas inválidas são tratadas sem encerrar o menu:
+Invalid input is handled without terminating the menu:
 
 ```text
 Escolha uma opção: 2
@@ -269,9 +291,9 @@ Entrada inválida: informe ao menos uma nota
 
 ---
 
-## Testes e qualidade
+## Tests and code quality
 
-### Comandos principais
+### Main validation commands
 
 ```bash
 python -m pytest
@@ -280,168 +302,189 @@ ruff format --check .
 python -m compileall src
 ```
 
-### Cobertura local opcional
+### Optional local coverage report
 
 ```bash
 python -m pytest --cov=src --cov-report=term-missing
 ```
 
-O repositório registra **32 casos de teste aprovados**, incluindo:
+The repository records **32 passing test cases**, covering areas such as:
 
-- resultados esperados para os algoritmos;
-- entradas vazias;
-- valores negativos e repetidos;
-- tipos inadequados;
-- validação de senha;
-- busca e ordenação;
-- recuperação da CLI diante de opções ou entradas inválidas;
-- testes parametrizados para reduzir repetição.
+- expected results for the implemented algorithms;
+- empty inputs;
+- negative and duplicate values;
+- invalid types;
+- password-rule failures;
+- search and sorting behavior;
+- CLI recovery after invalid options or data;
+- parametrized scenarios that reduce duplicated test code.
 
-Não é publicada uma porcentagem de cobertura no README, evitando transformar uma execução local não registrada em métrica oficial do projeto.
-
----
-
-## Integração contínua
-
-O workflow [`Testes e qualidade`](.github/workflows/tests.yml) é executado em eventos de `push` e `pull_request`.
-
-Para cada versão da matriz — Python 3.11, 3.12 e 3.13 — o GitHub Actions:
-
-1. baixa o repositório;
-2. configura a versão correspondente do Python;
-3. instala as dependências;
-4. executa `ruff check .`;
-5. executa `ruff format --check .`;
-6. executa `python -m pytest`.
-
-A estratégia usa `fail-fast: false`, permitindo que todas as versões sejam avaliadas mesmo quando uma delas falha.
-
-[Consultar o histórico do workflow](https://github.com/matheusflorindo32/desafio-python-github-copilot/actions/workflows/tests.yml)
+No coverage percentage is published in this README, avoiding an unsupported quality claim based on an unrecorded local run.
 
 ---
 
-## Uso do GitHub Copilot
+## Continuous integration
 
-O Copilot foi empregado como **assistente de auditoria**, e não como fonte infalível ou responsável final pelo código.
+The [`Tests and quality`](.github/workflows/tests.yml) workflow runs on both `push` and `pull_request` events.
 
-### Processo adotado
+For each matrix version — Python 3.11, 3.12, and 3.13 — GitHub Actions:
+
+1. checks out the repository;
+2. configures the selected Python version;
+3. installs the dependencies;
+4. runs `ruff check .`;
+5. runs `ruff format --check .`;
+6. runs `python -m pytest`.
+
+The matrix uses `fail-fast: false`, allowing every supported version to complete even when another matrix entry fails.
+
+[View the workflow history](https://github.com/matheusflorindo32/desafio-python-github-copilot/actions/workflows/tests.yml)
+
+---
+
+## Responsible use of GitHub Copilot
+
+GitHub Copilot was used as an **audit and suggestion assistant**, not as an infallible source or the final owner of technical decisions.
+
+### Review process
 
 ```mermaid
 flowchart LR
-    A[Auditoria do projeto] --> B[Sugestões do Copilot]
-    B --> C[Revisão humana]
-    C --> D{A sugestão é correta e útil?}
-    D -->|Sim| E[Implementação controlada]
-    D -->|Não| F[Rejeição ou adiamento]
-    E --> G[Testes e CI]
-    G --> H[Registro das evidências]
+    A[Repository audit] --> B[Copilot suggestions]
+    B --> C[Human review]
+    C --> D{Correct and useful?}
+    D -->|Yes| E[Controlled implementation]
+    D -->|No| F[Reject or defer]
+    E --> G[Tests and CI]
+    G --> H[Evidence and documentation]
 ```
 
-| Sugestão analisada | Decisão | Justificativa |
+| Suggestion reviewed | Decision | Rationale |
 |---|---|---|
-| Matriz Python 3.11–3.13 | Aceita | Baixo risco e benefício verificável |
-| CLI não interativa com `argparse` | Adiada | Ampliaria o escopo do desafio |
-| `target-version` do Ruff como lista | Rejeitada | A configuração espera uma versão mínima única |
+| Python 3.11–3.13 CI matrix | Accepted | Low risk and measurable compatibility benefit |
+| Non-interactive CLI with `argparse` | Deferred | Would expand the challenge scope |
+| Ruff `target-version` as a list | Rejected | Ruff expects one minimum target version |
 
-A matriz de compatibilidade foi implementada no [Pull Request nº 1](https://github.com/matheusflorindo32/desafio-python-github-copilot/pull/1) e validada pelo GitHub Actions.
+The compatibility matrix was implemented through [Pull Request #1](https://github.com/matheusflorindo32/desafio-python-github-copilot/pull/1) and validated by GitHub Actions.
 
-Documentos relacionados:
+Related records:
 
 - [`docs/processo-com-copilot.md`](docs/processo-com-copilot.md)
 - [`docs/evidencias.md`](docs/evidencias.md)
 - [`docs/decisoes-tecnicas.md`](docs/decisoes-tecnicas.md)
 
 > [!TIP]
-> O aprendizado central não foi “aceitar respostas da IA”, mas formular problemas, revisar sugestões, testar comportamentos e documentar decisões.
+> The central lesson was not to accept AI output, but to define contracts, review suggestions, test behavior, and document decisions.
 
 ---
 
-## Decisões técnicas
+## Engineering decisions
 
-- **Separação de responsabilidades:** a CLI trata interação; os módulos concentram a lógica.
-- **Funções pequenas:** facilitam leitura, reutilização e testes.
-- **Type hints e docstrings:** tornam os contratos mais visíveis.
-- **Exceções coerentes:** `TypeError` indica tipo inadequado e `ValueError`, valor fora do contrato.
-- **Legibilidade:** nomes em português e soluções explícitas têm prioridade sobre atalhos difíceis de ensinar.
-- **Complexidade:** busca binária demonstra `O(log n)`; bubble sort permanece como recurso didático; `sorted` representa a alternativa eficiente.
-- **Qualidade automatizada:** pytest e Ruff reduzem regressões e inconsistências.
+- **Separation of concerns:** the CLI handles interaction while modules contain the logic.
+- **Small functions:** improve readability, reuse, and testability.
+- **Type hints and docstrings:** make contracts visible to readers and development tools.
+- **Explicit exceptions:** `TypeError` represents an invalid type; `ValueError` represents a value outside the accepted contract.
+- **Readable solutions:** clear educational implementations are preferred over compact but obscure shortcuts.
+- **Complexity awareness:** binary search demonstrates `O(log n)`; bubble sort remains intentionally didactic; `sorted` represents the efficient alternative.
+- **Automated safeguards:** pytest and Ruff reduce regressions and inconsistencies.
 
-A justificativa completa está em [`docs/decisoes-tecnicas.md`](docs/decisoes-tecnicas.md).
+The full rationale is documented in [`docs/decisoes-tecnicas.md`](docs/decisoes-tecnicas.md).
 
 ---
 
-## Documentação complementar
+## Project context: DIO challenge
 
-| Documento | Conteúdo |
+This repository was developed for DIO's **“Resolvendo Códigos em Python com o GitHub Copilot”** educational challenge.
+
+The original learning scope was expanded with:
+
+- a modular three-level structure;
+- an interactive CLI;
+- explicit input validation;
+- 32 test cases;
+- Ruff quality checks;
+- multi-version continuous integration;
+- technical decision records;
+- documented human review of AI-generated suggestions.
+
+The Portuguese delivery context and checklist remain available in [`ENTREGA-DIO.md`](ENTREGA-DIO.md) and [`README.pt-BR.md`](README.pt-BR.md).
+
+---
+
+## Supporting documentation
+
+| Document | Purpose |
 |---|---|
-| [`ENTREGA-DIO.md`](ENTREGA-DIO.md) | Checklist e informações da entrega |
-| [`docs/decisoes-tecnicas.md`](docs/decisoes-tecnicas.md) | Arquitetura, padrões e limitações |
-| [`docs/processo-com-copilot.md`](docs/processo-com-copilot.md) | Fluxo responsável de desenvolvimento assistido |
-| [`docs/evidencias.md`](docs/evidencias.md) | Registros verificáveis do processo |
-| [`CONTRIBUTING.md`](CONTRIBUTING.md) | Regras para contribuições |
+| [`README.pt-BR.md`](README.pt-BR.md) | Complete Brazilian Portuguese version |
+| [`ENTREGA-DIO.md`](ENTREGA-DIO.md) | Challenge delivery checklist and context |
+| [`docs/decisoes-tecnicas.md`](docs/decisoes-tecnicas.md) | Architecture, patterns, complexity, and limitations |
+| [`docs/processo-com-copilot.md`](docs/processo-com-copilot.md) | Responsible AI-assisted development process |
+| [`docs/evidencias.md`](docs/evidencias.md) | Verifiable process records |
+| [`CONTRIBUTING.md`](CONTRIBUTING.md) | Contribution requirements |
 
 ---
 
-## Limitações atuais
+## Current limitations
 
-| Limitação | Contexto |
+| Limitation | Context |
 |---|---|
-| CLI exclusivamente interativa | O modo não interativo foi adiado para manter o escopo |
-| Tokenização simplificada | Não pretende cobrir todas as regras linguísticas |
-| Validação pedagógica de senha | Não mede, isoladamente, segurança real |
-| Sem testes baseados em propriedades | `hypothesis` não foi incluído nesta etapa |
-| Documentação em Markdown | Um portal com MkDocs ou Sphinx não foi priorizado |
-| Mensagens somente em português | Internacionalização ainda não foi implementada |
+| Interactive-only CLI | A non-interactive mode was deferred to preserve scope |
+| Portuguese source identifiers and messages | Preserved from the original Brazilian challenge |
+| Simplified tokenization | Does not aim to cover complete linguistic rules |
+| Educational password validation | Does not measure real-world password security by itself |
+| No property-based tests | `hypothesis` was not included in this iteration |
+| Markdown-only documentation | A MkDocs or Sphinx portal was not prioritized |
 
 ---
 
 ## Roadmap
 
-- adicionar execução não interativa com `argparse`;
-- avaliar testes baseados em propriedades;
-- ampliar os exemplos de uso;
-- estudar internacionalização;
-- publicar documentação navegável;
-- adicionar novos temas, como grafos, árvores e programação dinâmica;
-- criar benchmarks antes de afirmar ganhos de desempenho;
-- avaliar containerização.
+- add a non-interactive `argparse` execution mode;
+- evaluate property-based testing;
+- expand usage examples;
+- consider English identifiers and messages in a future international-first project;
+- publish navigable documentation;
+- add topics such as graphs, trees, and dynamic programming;
+- create benchmarks before making performance claims;
+- evaluate containerization.
 
-Itens do roadmap são possibilidades futuras e não representam funcionalidades disponíveis atualmente.
-
----
-
-## Contribuição
-
-Contribuições são bem-vindas. O fluxo recomendado inclui:
-
-1. criar um fork e uma branch baseada em `main`;
-2. implementar a alteração com type hints, docstring e testes;
-3. executar pytest e Ruff;
-4. usar um commit curto e descritivo;
-5. abrir um Pull Request explicando a mudança e a validação realizada.
-
-Consulte [`CONTRIBUTING.md`](CONTRIBUTING.md) para os detalhes.
+Roadmap items are future possibilities and are not presented as currently available features.
 
 ---
 
-## Autor
+## Contributing
+
+Contributions are welcome. The recommended workflow is:
+
+1. fork the repository and create a branch from `main`;
+2. implement the change with type hints, a docstring, and tests;
+3. run pytest and Ruff;
+4. use a short, descriptive commit message;
+5. open a Pull Request explaining the change and its validation.
+
+See [`CONTRIBUTING.md`](CONTRIBUTING.md) for the complete guidance.
+
+---
+
+## Author
 
 **Matheus Florindo de Deus**
 
 [![GitHub](https://img.shields.io/badge/GitHub-matheusflorindo32-181717?style=for-the-badge&logo=github)](https://github.com/matheusflorindo32)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Matheus%20Florindo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/matheus-florindo-de-deus-b953b017a/)
 
 ---
 
-## Licença
+## License
 
-Distribuído sob a licença MIT. Consulte o arquivo [`LICENSE`](LICENSE).
+Distributed under the MIT License. See [`LICENSE`](LICENSE).
 
 ---
 
 <div align="center">
 
-Desenvolvimento assistido por IA, validado por testes e revisão humana.
+AI-assisted development, validated through tests and human review.
 
-[Voltar ao início](#laboratório-de-algoritmos-com-python-e-github-copilot)
+[Back to top](#python-algorithms-lab-with-github-copilot)
 
 </div>
