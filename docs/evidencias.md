@@ -23,3 +23,16 @@ verificados.
 
 ## GitHub Actions
 > Adicione aqui uma captura da execução concluída do workflow “Testes e qualidade”.
+
+## Uso do GitHub Copilot — matriz de compatibilidade
+
+- **Data:** 31/07/2026
+- **Objetivo:** analisar tecnicamente o projeto e identificar uma melhoria pequena e mensurável.
+- **Sugestões do Copilot:** modo não interativo com `argparse`, revisão de contratos e matriz de versões Python no GitHub Actions.
+- **Decisão adotada:** implementar somente a matriz para Python 3.11, 3.12 e 3.13.
+- **Justificativa:** a melhoria é coerente com `requires-python = ">=3.11"`, possui baixo risco e permite comprovação automática.
+- **Sugestões recusadas ou ajustadas:** o modo não interativo foi adiado por ampliar o escopo. A sugestão de transformar `target-version` do Ruff em lista não foi adotada, pois `py311` representa corretamente a versão mínima suportada.
+- **Revisão humana:** a alteração foi limitada ao workflow, preservando algoritmos, CLI e testes.
+- **Validação:** Ruff, formatação e pytest executados pelo GitHub Actions nas três versões.
+- **Resultado:** preencher após a aprovação dos três jobs.
+- **Aprendizado:** sugestões de IA precisam ser avaliadas criticamente antes de serem incorporadas.
